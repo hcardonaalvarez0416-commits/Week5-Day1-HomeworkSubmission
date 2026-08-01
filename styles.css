@@ -383,3 +383,25 @@ main #album .photo img {
     display: inline-block;
     letter-spacing: 2px;
 }
+
+
+
+
+
+
+
+.highlighted-activity {
+    background-color: #8bc34a !important; 
+    color: white !important;               
+}
+
+
+tbody tr td:not(:first-child) {
+    cursor: pointer;
+}
+
+/* Revert the cursor back to a normal arrow on unclickable cells */
+tbody tr td:has(:contains("Not Available")),
+tbody tr td:has(:contains("not available")) {
+    cursor: default;
+}
